@@ -1,0 +1,23 @@
+i2c:
+  bus: 21
+  address: 0x27
+
+banks:
+  A:
+    outputs: [GPA0, GPA1]
+    inputs: [GPA2, GPA3, GPA4, GPA5, GPA6, GPA7]
+  B:
+    inputs: [GPB0, GPB1]
+    outputs: [GPB2, GPB3, GPB4, GPB5, GPB6, GPB7]
+
+presets:
+  all_off:
+    GPA2: false
+    GPA3: false
+    GPB2: false
+    GPB3: false
+  lights_on:
+    GPA0: true
+    GPA3: true
+    GPB2: true
+    GPB3: true

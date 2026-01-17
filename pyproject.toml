@@ -1,0 +1,26 @@
+[project]
+name = "mcp23017-driver"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "loguru>=0.7.3",
+    "pyyaml>=6.0.2",
+    "smbus2>=0.6.0",
+]
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+]
+
+zmq = [
+  "pyzmq>=25",
+]
+
+[dependency-groups]
+dev = [
+    "build>=1.4.0",
+]
